@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101410">
+<title>Projeto 80kg | Painel de Hipertrofia</title>
+<style>
+:root{--bg:#0d110e;--panel:#151c17;--panel2:#1b241e;--line:#2a382e;--text:#f2f6f1;--muted:#9aa99d;--green:#a8ef70;--green2:#6dbd45;--orange:#f0b66b;--radius:20px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#203322 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:28px 20px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:var(--green);color:#14200f;display:grid;place-items:center;font-size:23px;font-weight:900}.eyebrow{font-size:11px;letter-spacing:.17em;color:var(--green);font-weight:800}.brand h1{font-size:18px;margin:2px 0 0}.date{color:var(--muted);font-size:13px;text-align:right}.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:16px;margin-bottom:16px}.hero-main,.weight-card,.card{background:linear-gradient(145deg,#19231c,#131a15);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.hero-main{min-height:220px;position:relative;overflow:hidden}.hero-main:after{content:"80";position:absolute;right:18px;bottom:-38px;font-size:190px;font-weight:900;color:#a8ef700d;pointer-events:none}.tag{display:inline-flex;align-items:center;gap:7px;color:var(--green);background:#a8ef7014;border:1px solid #a8ef7033;padding:7px 11px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:.08em}.hero h2{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:18px 0 8px;max-width:600px}.hero p{color:var(--muted);margin:0;max-width:500px;line-height:1.55}.weight-card{display:flex;flex-direction:column;justify-content:space-between}.weight-top{display:flex;justify-content:space-between;align-items:center}.weight-card h3{margin:0;font-size:14px}.weight-number{font-size:42px;font-weight:850;margin:16px 0 4px}.weight-number small{font-size:16px;color:var(--muted);font-weight:600}.weight-card input{width:100%;background:#0e1510;border:1px solid var(--line);border-radius:11px;padding:12px;color:var(--text);font-size:15px;outline:none}.weight-card button,.reset-btn{background:var(--green);border:0;border-radius:11px;color:#14200f;padding:11px 14px;font-weight:800;cursor:pointer}.weight-entry{display:flex;gap:8px;margin-top:12px}.weight-entry button{white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px}.stat span{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:7px}.progress{height:8px;background:#29352c;border-radius:99px;overflow:hidden;margin-top:12px}.progress i{display:block;height:100%;width:0;background:var(--green);border-radius:99px;transition:width .2s}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.section-head h2{font-size:21px;margin:0}.section-head p{color:var(--muted);font-size:12px;margin:5px 0 0}.pill{font-size:11px;color:var(--green);background:#a8ef7014;padding:7px 10px;border-radius:99px;white-space:nowrap}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.meal,.exercise-group{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:12px}.meal-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.meal h3,.exercise-group h3{font-size:15px;margin:0}.time{font-size:11px;color:var(--green);font-weight:800}.kcal{font-size:11px;color:var(--muted);white-space:nowrap}.items{color:var(--muted);font-size:13px;line-height:1.65;margin:10px 0 13px}.check{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-top:1px solid #29352c;cursor:pointer;font-size:13px;line-height:1.4}.check input{appearance:none;flex:0 0 19px;width:19px;height:19px;border:1.5px solid #657668;border-radius:6px;background:#101711;margin:0;cursor:pointer;position:relative}.check input:checked{background:var(--green);border-color:var(--green)}.check input:checked:after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#14200f;font-size:14px;font-weight:900}.check.done span{text-decoration:line-through;color:#78867b}.workout-banner{background:#1b2b1d;border:1px solid #36533a;border-radius:17px;padding:16px 18px;margin-bottom:13px;display:flex;justify-content:space-between;gap:12px;align-items:center}.workout-banner strong{display:block;margin-bottom:4px}.workout-banner span{font-size:12px;color:#b4c5b5}.exercise-group .sub{font-size:12px;color:var(--muted);margin:6px 0 10px}.exercise-line{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #29352c;font-size:13px}.exercise-line small{color:var(--muted);font-size:11px}.exercise-line .check{border:0;padding:0}.exercise-line .check input{flex-basis:19px}.supp-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.supp{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px}.supp strong{display:block;font-size:14px;margin-bottom:5px}.supp p{font-size:12px;color:var(--muted);margin:0 0 10px}.history{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.history-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #29352c;font-size:13px}.history-row:last-child{border:0}.empty{color:var(--muted);font-size:13px}.foot{color:#748277;font-size:11px;line-height:1.6;margin-top:24px;text-align:center}.reset-btn{background:transparent;color:var(--muted);border:1px solid var(--line);font-size:11px;padding:8px 10px}.reset-btn:hover{border-color:var(--green);color:var(--green)}
+@media(max-width:760px){.wrap{padding:18px 14px 40px}.hero{grid-template-columns:1fr}.hero-main{min-height:190px}.stats{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.section-head{align-items:start}.weight-card{min-height:190px}.top{align-items:flex-start}.date{max-width:130px}.hero-main:after{font-size:140px}.supp-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">80</div><div><div class="eyebrow">PROJETO HIPERTROFIA</div><h1>Seu painel de evolução</h1></div></div>
+    <div class="date" id="todayLabel">Carregando data…</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-main">
+      <span class="tag">● FOCO: MASSA MUSCULAR</span>
+      <h2>Construindo sua melhor versão.</h2>
+      <p>Consistência todos os dias. Marque suas refeições, complete o treino e acompanhe sua evolução dos 68 kg até os 80 kg.</p>
+    </div>
+    <div class="weight-card">
+      <div class="weight-top"><h3>Meu peso de hoje</h3><span class="pill">META 80 KG</span></div>
+      <div><div class="weight-number" id="currentWeight">68,0 <small>kg</small></div><div class="progress"><i id="weightProgress"></i></div></div>
+      <div class="weight-entry"><input id="weightInput" type="number" min="30" max="250" step=".1" placeholder="Ex.: 68,4"><button id="saveWeight">Salvar</button></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span>CALORIAS-ALVO</span><strong>2.850 kcal</strong></div>
+    <div class="stat"><span>PROTEÍNA-ALVO</span><strong>140 g</strong></div>
+    <div class="stat"><span>CHECKS DO DIA</span><strong id="doneCount">0/0</strong></div>
+    <div class="stat"><span>PROGRESSO DIÁRIO</span><strong id="percent">0%</strong><div class="progress"><i id="dailyProgress"></i></div></div>
+  </section>
+
+  <div class="section-head"><div><h2>Alimentação</h2><p>Marque cada refeição quando concluir.</p></div><span class="pill">6 refeições</span></div>
+  <section class="grid2" id="meals">
+    <div>
+      <article class="meal"><div class="meal-head"><h3>☀️ Café da manhã</h3><span class="time">07:00</span></div><div class="items">2 ovos · 2 pães franceses (100 g) · 1 banana · 250 ml de leite integral</div><label class="check"><input type="checkbox" data-check="meal-breakfast"><span>Refeição concluída</span></label></article>
+      <article class="meal"><div class="meal-head"><h3>🍶 Lanche da manhã</h3><span class="time">10:00</span></div><div class="items">170 g de iogurte natural · 30 g de aveia · 15 g de pasta de amendoim</div><label class="check"><input type="checkbox" data-check="meal-snack1"><span>Refeição concluída</span></label></article>
+      <article class="meal"><div class="meal-head"><h3>🍛 Almoço</h3><span class="time">12:30</span></div><div class="items">180 g de arroz cozido · 100 g de feijão · 120 g de frango · salada · 5 g de azeite</div><label class="check"><input type="checkbox" data-check="meal-lunch"><span>Refeição concluída</span></label></article>
+    </div>
+    <div>
+      <article class="meal"><div class="meal-head"><h3>🥤 Lanche / pré-treino</h3><span class="time">16:30</span></div><div class="items">Vitamina: 250 ml de leite · 1 banana · 40 g de aveia · 10 g de pasta de amendoim</div><label class="check"><input type="checkbox" data-check="meal-pre"><span>Refeição concluída</span></label></article>
+      <article class="meal"><div class="meal-head"><h3>🍽️ Jantar / pós-treino</h3><span class="time">20:30–21:30</span></div><div class="items">180 g de arroz cozido · 120 g de carne magra · 80 g de feijão · legumes</div><label class="check"><input type="checkbox" data-check="meal-dinner"><span>Refeição concluída</span></label></article>
+      <article class="meal"><div class="meal-head"><h3>🌙 Ceia</h3><span class="time">22:30</span></div><div class="items">200 ml de leite integral · 50 g de pão integral</div><label class="check"><input type="checkbox" data-check="meal-supper"><span>Refeição concluída</span></label></article>
+    </div>
+  </section>
+
+  <div class="section-head"><div><h2>Treino do dia</h2><p>O treino muda automaticamente conforme o dia da semana.</p></div><button class="reset-btn" id="clearToday">Desmarcar checks de hoje</button></div>
+  <div class="workout-banner"><div><strong id="workoutTitle">Carregando treino…</strong><span id="workoutFocus">Sua programação semanal</span></div><span class="pill" id="workoutDay">HOJE</span></div>
+  <section id="workoutList" class="grid2"></section>
+
+  <div class="section-head"><div><h2>Suplementação e recuperação</h2><p>Registre seus hábitos diários.</p></div></div>
+  <section class="supp-grid">
+    <article class="supp"><strong>Creatina</strong><p>3–5 g diariamente, conforme tolerância e orientação profissional.</p><label class="check"><input type="checkbox" data-check="supp-creatine"><span>Tomei creatina</span></label></article>
+    <article class="supp"><strong>Hipercalórico</strong><p>Use apenas se precisar complementar as calorias da alimentação.</p><label class="check"><input type="checkbox" data-check="supp-gainer"><span>Usei se necessário</span></label></article>
+    <article class="supp"><strong>Hidratação</strong><p>Mantenha hidratação adequada ao longo do dia.</p><label class="check"><input type="checkbox" data-check="habit-water"><span>Cuidei da hidratação</span></label></article>
+    <article class="supp"><strong>Sono</strong><p>Busque uma rotina que permita 7–9 horas de sono.</p><label class="check"><input type="checkbox" data-check="habit-sleep"><span>Priorizei meu descanso</span></label></article>
+  </section>
+
+  <div class="section-head"><div><h2>Histórico de peso</h2><p>Seus registros ficam salvos neste dispositivo.</p></div></div>
+  <section class="history" id="history"><div class="empty">Nenhum peso registrado ainda. Salve seu primeiro peso acima.</div></section>
+  <p class="foot">Seus checks diários são salvos neste navegador e reiniciam automaticamente à meia-noite (horário local do dispositivo). O histórico de peso não é apagado. Esta página não substitui orientação médica ou nutricional.</p>
+</div>
+<script>
+const KEY='projeto80kg_v1';
+const workouts={
+  1:{title:'Upper A',focus:'Peito prioritário · costas · ombros · braços',groups:[['Peito',[['Supino inclinado com halteres','3 × 8–12'],['Supino máquina','2 × 10–12']]],['Costas',[['Puxada alta','3 × 10–12'],['Remada baixa','2 × 10–12']]],['Ombros e braços',[['Elevação lateral','3 × 12–15'],['Tríceps corda','2 × 12–15'],['Rosca direta','2 × 10–12']]]]},
+  2:{title:'Lower A',focus:'Quadríceps · posteriores · panturrilhas',groups:[['Pernas',[['Agachamento','3 × 8–12'],['Leg press','2 × 10–12'],['Cadeira extensora','2 × 12–15'],['Mesa flexora','3 × 10–12'],['Panturrilha','3 × 12–15']]]]},
+  3:{title:'Recuperação',focus:'Dia sem musculação programada · caminhada leve opcional',groups:[['Recuperação',[['Caminhada leve ou mobilidade (opcional)','1 atividade'],['Respeitar a recuperação','feito']]]]},
+  4:{title:'Upper B',focus:'Peito · costas · ombros · braços',groups:[['Peito e costas',[['Supino reto','3 × 8–12'],['Crossover','2 × 12–15'],['Remada articulada','3 × 8–12'],['Puxada neutra','2 × 10–12']]],['Ombros e braços',[['Desenvolvimento máquina','2 × 10–12'],['Elevação lateral','2 × 12–15'],['Rosca Scott','2 × 10–12'],['Rosca martelo','2 × 10–12'],['Tríceps francês','2 × 10–12']]]]},
+  5:{title:'Lower B',focus:'Quadríceps · posteriores · panturrilhas',groups:[['Pernas',[['Cadeira extensora','3 × 12–15'],['Stiff','3 × 10–12'],['Mesa flexora','2 × 10–12'],['Leg press','2 × 10–12'],['Panturrilha sentado','3 × 12–15']]]]},
+  6:{title:'Recuperação',focus:'Descanso · alimentação e sono continuam importantes',groups:[['Recuperação',[['Descanso e recuperação','feito']]]]},
+  0:{title:'Recuperação',focus:'Descanso · prepare-se para a próxima semana',groups:[['Recuperação',[['Descanso e recuperação','feito']]]]}
+};
+function localDateKey(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+let state=load();
+function ensureDay(){const today=localDateKey();if(state.day!==today){state.day=today;state.checks={};save()} }
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+function renderDate(){document.getElementById('todayLabel').textContent=new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long',year:'numeric'})}
+function renderWorkout(){
+ const day=new Date().getDay(),w=workouts[day];document.getElementById('workoutTitle').textContent=w.title;document.getElementById('workoutFocus').textContent=w.focus;document.getElementById('workoutDay').textContent=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'][day];
+ const host=document.getElementById('workoutList');host.innerHTML='';
+ w.groups.forEach((g,gi)=>{const article=document.createElement('article');article.className='exercise-group';article.innerHTML=`<h3>${g[0]}</h3><div class="sub">${g[1].length} itens programados</div>`;
+ g[1].forEach((ex,ei)=>{const id=`workout-${day}-${gi}-${ei}`;const line=document.createElement('div');line.className='exercise-line';line.innerHTML=`<span>${ex[0]}</span><small>${ex[1]}</small><label class="check"><input type="checkbox" data-check="${id}" aria-label="Concluído: ${ex[0]}"></label>`;article.appendChild(line)});
+ host.appendChild(article)});
+}
+function bindChecks(){
+ document.querySelectorAll('[data-check]').forEach(el=>{const id=el.dataset.check;el.checked=!!state.checks[id];el.closest('.check')?.classList.toggle('done',el.checked);el.addEventListener('change',()=>{state.checks[id]=el.checked;save();el.closest('.check')?.classList.toggle('done',el.checked);updateProgress()})});
+}
+function updateProgress(){const all=[...document.querySelectorAll('[data-check]')];const done=all.filter(x=>x.checked).length;const pct=all.length?Math.round(done/all.length*100):0;document.getElementById('doneCount').textContent=`${done}/${all.length}`;document.getElementById('percent').textContent=pct+'%';document.getElementById('dailyProgress').style.width=pct+'%'}
+function renderWeight(){const latest=state.weights?.[0]?.value??68;document.getElementById('currentWeight').innerHTML=`${Number(latest).toFixed(1).replace('.',',')} <small>kg</small>`;document.getElementById('weightProgress').style.width=Math.max(0,Math.min(100,(latest-68)/(80-68)*100))+'%';const h=document.getElementById('history');if(!state.weights?.length){h.innerHTML='<div class="empty">Nenhum peso registrado ainda. Salve seu primeiro peso acima.</div>';return}h.innerHTML=state.weights.slice(0,10).map(x=>`<div class="history-row"><span>${x.date}</span><strong>${Number(x.value).toFixed(1).replace('.',',')} kg</strong></div>`).join('')}
+document.getElementById('saveWeight').addEventListener('click',()=>{const v=Number(document.getElementById('weightInput').value);if(!v||v<30||v>250){alert('Digite um peso válido.');return}state.weights=state.weights||[];state.weights.unshift({value:v,date:new Date().toLocaleDateString('pt-BR')});state.weights=state.weights.slice(0,100);save();renderWeight();document.getElementById('weightInput').value=''});
+document.getElementById('clearToday').addEventListener('click',()=>{if(confirm('Quer desmarcar todos os checks de hoje?')){state.checks={};save();document.querySelectorAll('[data-check]').forEach(el=>{el.checked=false;el.closest('.check')?.classList.remove('done')});updateProgress()}});
+function init(){ensureDay();renderDate();renderWorkout();bindChecks();updateProgress();renderWeight()}
+init();
+setInterval(()=>{const old=state.day;ensureDay();if(state.day!==old){init()}},15000);
+</script>
+</body>
+</html>
